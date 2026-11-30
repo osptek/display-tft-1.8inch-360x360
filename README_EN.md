@@ -63,13 +63,19 @@ Repo id: `display-tft-1.8inch-360x360`
   </tr>
   <tr>
     <td align="center" width="50%">
+      <a href="./versions/YDP180BT007-V3/"><img alt="YDP180BT007-V3" src="./versions/YDP180BT007-V3/images/product.png" width="400" /></a>
+      <br>
+      <b>YDP180BT007-V3</b>
+      <br>
+      <sub>JD9855A · QSPI · Touch — · <a href="./versions/YDP180BT007-V3/">Full docs →</a></sub>
+    </td>
+    <td align="center" width="50%">
       <a href="./versions/YDP180BT008-V10/"><img alt="YDP180BT008-V10" src="./versions/YDP180BT008-V10/images/recommend-optimized%20%281%29.png" width="400" /></a>
       <br>
       <b>YDP180BT008-V10</b>
       <br>
       <sub>JD9855 · MIPI · Touch CST816D · <a href="./versions/YDP180BT008-V10/">Full docs →</a></sub>
     </td>
-    <td></td>
   </tr>
 </table>
 
@@ -79,6 +85,7 @@ Repo id: `display-tft-1.8inch-360x360`
 | :--- | :--- | :--- | :--- | :--- |
 | YDP180B005-V3 | JD9855A | — | QSPI | [Full docs](./versions/YDP180B005-V3/) |
 | YDP180B007-V3 | JD9855A | — | QSPI | [Full docs](./versions/YDP180B007-V3/) |
+| YDP180BT007-V3 | JD9855A | — | QSPI | [Full docs](./versions/YDP180BT007-V3/) |
 | YDP180BT008-V10 | JD9855 | CST816D | MIPI | [Full docs](./versions/YDP180BT008-V10/) |
 
 </sub>

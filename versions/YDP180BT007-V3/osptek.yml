@@ -1,0 +1,10 @@
+id: YDP180BT007-V3
+category: displays
+size: "1.8"
+panel: tft
+resolution: 360x360
+interface: [qspi]
+driver: JD9855A
+touch: null
+outline: 55.80 x 55.80 x 4.35 mm
+active_area: "Φ45.68 mm"

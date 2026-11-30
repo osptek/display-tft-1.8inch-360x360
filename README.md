@@ -63,13 +63,19 @@
   </tr>
   <tr>
     <td align="center" width="50%">
+      <a href="./versions/YDP180BT007-V3/"><img alt="YDP180BT007-V3" src="./versions/YDP180BT007-V3/images/product.png" width="400" /></a>
+      <br>
+      <b>YDP180BT007-V3</b>
+      <br>
+      <sub>JD9855A · QSPI · 触摸 — · <a href="./versions/YDP180BT007-V3/">完整资料 →</a></sub>
+    </td>
+    <td align="center" width="50%">
       <a href="./versions/YDP180BT008-V10/"><img alt="YDP180BT008-V10" src="./versions/YDP180BT008-V10/images/recommend-optimized%20%281%29.png" width="400" /></a>
       <br>
       <b>YDP180BT008-V10</b>
       <br>
       <sub>JD9855 · MIPI · 触摸 CST816D · <a href="./versions/YDP180BT008-V10/">完整资料 →</a></sub>
     </td>
-    <td></td>
   </tr>
 </table>
 
@@ -79,6 +85,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | YDP180B005-V3 | JD9855A | — | QSPI | [完整资料](./versions/YDP180B005-V3/) |
 | YDP180B007-V3 | JD9855A | — | QSPI | [完整资料](./versions/YDP180B007-V3/) |
+| YDP180BT007-V3 | JD9855A | — | QSPI | [完整资料](./versions/YDP180BT007-V3/) |
 | YDP180BT008-V10 | JD9855 | CST816D | MIPI | [完整资料](./versions/YDP180BT008-V10/) |
 
 </sub>
